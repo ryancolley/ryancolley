@@ -1,5 +1,5 @@
-### Contributions summary (2025-11-28 → 2026-11-28)
-- Total contributions: **74**
+### Contributions summary (2025-11-30 → 2026-11-29)
+- Total contributions: **73**
 - Commits: **27**, Issues: **0**, PRs: **1**, Reviews: **0**
 - Repositories contributed to: **1**
 
@@ -9,7 +9,7 @@
 - 👁️ Code review: **0%**
 - 🐛 Issues: **0%**
 
-- 🔒 Includes anonymized private/internal activity: **45** (since 2025-11-28)
+- 🔒 Includes anonymized private/internal activity: **44** (since 2025-12-01)
 
 #### Top commit repos
 - **ryancolley/ryancolley**: 27
