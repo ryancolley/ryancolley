@@ -1,4 +1,4 @@
-### Contributions summary (2025-12-31 → 2026-12-31)
+### Contributions summary (2026-01-01 → 2027-01-01)
 - Total contributions: **37**
 - Commits: **3**, Issues: **0**, PRs: **0**, Reviews: **0**
 
