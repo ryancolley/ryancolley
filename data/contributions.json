@@ -4,8 +4,8 @@
     "name": null
   },
   "range": {
-    "from": "2026-01-01",
-    "to": "2027-01-01"
+    "from": "2026-01-02",
+    "to": "2027-01-02"
   },
   "totals": {
     "calendar_total": 37,
@@ -31,11 +31,6 @@
     "reviews": []
   },
   "calendar_days": [
-    {
-      "date": "2026-01-01",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2026-01-02",
       "count": 2,
@@ -1858,6 +1853,11 @@
     },
     {
       "date": "2027-01-01",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "level": "NONE"
     }
